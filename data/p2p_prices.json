@@ -1,101 +1,109 @@
 {
-  "updatedAt": 1797018737370,
+  "updatedAt": 1797070972757,
   "source": "Binance P2P web endpoint",
   "asset": "USDT",
   "prices": {
     "OMR": {
       "BUY": {
-        "price": 0.391,
+        "price": 0.392,
         "pickedIndex": 1,
         "availableRows": 10,
-        "advNo": "12919488509102678016",
-        "nickName": "BOOOOS1",
-        "minSingleTransAmount": "100",
-        "maxSingleTransAmount": "2500",
+        "advNo": "13915381302418497536",
+        "nickName": "Moosacrypto",
+        "minSingleTransAmount": "250",
+        "maxSingleTransAmount": "10000",
         "tradeMethods": [
           "Bank Muscat",
-          "Airtime Mobile Top-Up"
+          "Bank Dhofar",
+          "Ahli Bank",
+          "Arab Bank"
         ]
       },
       "SELL": {
         "price": 0.39,
         "pickedIndex": 1,
-        "availableRows": 10,
-        "advNo": "12959202066262917120",
-        "nickName": "RJBK_Exchange",
-        "minSingleTransAmount": "20",
-        "maxSingleTransAmount": "22",
+        "availableRows": 11,
+        "advNo": "12885803020736188416",
+        "nickName": "Golden_-P2P",
+        "minSingleTransAmount": "100",
+        "maxSingleTransAmount": "646",
         "tradeMethods": [
-          "Bank Transfer",
-          "Bank Muscat"
+          "Bank Muscat",
+          "Sohar International"
         ]
       }
     },
     "EGP": {
       "BUY": {
-        "price": 55.9,
+        "price": 55.98,
         "pickedIndex": 1,
         "availableRows": 11,
-        "advNo": "12963955098195386368",
-        "nickName": "Wez679",
-        "minSingleTransAmount": "20080",
-        "maxSingleTransAmount": "20090",
+        "advNo": "13916133296913768448",
+        "nickName": "Barshka_BIG_Trade",
+        "minSingleTransAmount": "70000",
+        "maxSingleTransAmount": "930000",
         "tradeMethods": [
-          "Instapay"
+          "Instapay",
+          "Alex Bank",
+          "CIB | Commercial International Bank Egypt",
+          "Bank Transfer",
+          "Emirates NBD"
         ]
       },
       "SELL": {
-        "price": 56.63,
+        "price": 56.24,
         "pickedIndex": 1,
         "availableRows": 11,
-        "advNo": "12941030119338897408",
-        "nickName": "AB-Alp",
-        "minSingleTransAmount": "53000",
-        "maxSingleTransAmount": "53001",
+        "advNo": "12804336135081504768",
+        "nickName": "Speed_4X4",
+        "minSingleTransAmount": "5000",
+        "maxSingleTransAmount": "5001",
         "tradeMethods": [
-          "VodafoneCash"
+          "VodafoneCash",
+          "Axis",
+          "we Pay",
+          "OrangeCash",
+          "EtisalatCash"
         ]
       }
     },
     "AED": {
       "BUY": {
-        "price": 3.69,
+        "price": 3.687,
         "pickedIndex": 1,
         "availableRows": 10,
-        "advNo": "13923409405070471168",
-        "nickName": "Obmeno4ka",
-        "minSingleTransAmount": "375",
-        "maxSingleTransAmount": "375",
+        "advNo": "12943971868633903104",
+        "nickName": "BLACK_ROSEEE",
+        "minSingleTransAmount": "10725",
+        "maxSingleTransAmount": "10725",
         "tradeMethods": [
-          "Bank Transfer"
+          "Bank Transfer (Middle East)"
         ]
       },
       "SELL": {
-        "price": 3.674,
+        "price": 3.675,
         "pickedIndex": 1,
         "availableRows": 10,
-        "advNo": "12939323797927395328",
-        "nickName": "KING_USDT12",
-        "minSingleTransAmount": "24999",
-        "maxSingleTransAmount": "25000",
+        "advNo": "12963940426792804352",
+        "nickName": "Libertymarketing",
+        "minSingleTransAmount": "2500",
+        "maxSingleTransAmount": "3000",
         "tradeMethods": [
-          "Bank Transfer",
-          "Abu Dhabi Commercial Bank ADCB",
-          "ADIB: Abu Dhabi Islamic Bank"
+          "Bank Transfer (Middle East)"
         ]
       }
     },
     "SAR": {
       "BUY": {
-        "price": 3.8,
+        "price": 3.81,
         "pickedIndex": 1,
         "availableRows": 11,
-        "advNo": "12963734864623243264",
-        "nickName": "Bader-KSA",
+        "advNo": "13919184473588178944",
+        "nickName": "usdt_7ksa",
         "minSingleTransAmount": "10000",
         "maxSingleTransAmount": "100000",
         "tradeMethods": [
-          "Bank Transfer",
+          "Transfers with specific bank",
           "Al Rajhi Bank",
           "Saudi National Bank (AlAhli Bank)"
         ]
@@ -118,16 +126,15 @@
     },
     "USD": {
       "BUY": {
-        "price": 1.001,
+        "price": 1.0,
         "pickedIndex": 1,
         "availableRows": 11,
-        "advNo": "13949143800846647296",
-        "nickName": "VARADERO-",
-        "minSingleTransAmount": "500",
-        "maxSingleTransAmount": "10000",
+        "advNo": "12964792675014377472",
+        "nickName": "User-0b8fc",
+        "minSingleTransAmount": "10",
+        "maxSingleTransAmount": "100",
         "tradeMethods": [
-          "TBC Bank",
-          "Bank of Georgia"
+          "Instant Transfer"
         ]
       },
       "SELL": {
