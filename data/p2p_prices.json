@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797981330783,
+  "updatedAt": 1797996250111,
   "source": "Binance P2P web endpoint",
   "asset": "USDT",
   "prices": {
@@ -8,14 +8,15 @@
         "price": 0.39,
         "pickedIndex": 1,
         "availableRows": 10,
-        "advNo": "13915103169146290176",
-        "nickName": "Ali_Albloshi",
-        "minSingleTransAmount": "150",
-        "maxSingleTransAmount": "16000",
+        "advNo": "13915381302418497536",
+        "nickName": "Moosacrypto",
+        "minSingleTransAmount": "200",
+        "maxSingleTransAmount": "10000",
         "tradeMethods": [
           "Bank Muscat",
-          "National Bank of Oman",
-          "Sohar International"
+          "Bank Dhofar",
+          "Ahli Bank",
+          "Arab Bank"
         ]
       },
       "SELL": {
@@ -33,25 +34,29 @@
     },
     "EGP": {
       "BUY": {
-        "price": 55.63,
+        "price": 55.68,
         "pickedIndex": 1,
         "availableRows": 11,
-        "advNo": "13950280112294649856",
-        "nickName": "cryptobooss",
-        "minSingleTransAmount": "40000",
-        "maxSingleTransAmount": "200000",
+        "advNo": "13961314207470866432",
+        "nickName": "MR_NARUTO",
+        "minSingleTransAmount": "50000",
+        "maxSingleTransAmount": "500000",
         "tradeMethods": [
-          "Instapay"
+          "Instapay",
+          "Bank Transfer",
+          "CIB | Commercial International Bank Egypt",
+          "Banque Misr",
+          "National Bank of Egypt (NBE)"
         ]
       },
       "SELL": {
-        "price": 56.12,
+        "price": 56.03,
         "pickedIndex": 1,
         "availableRows": 11,
-        "advNo": "12915847484036734976",
-        "nickName": "abofahd711",
-        "minSingleTransAmount": "10000",
-        "maxSingleTransAmount": "10001",
+        "advNo": "12626668756048740352",
+        "nickName": "ezzat",
+        "minSingleTransAmount": "60000",
+        "maxSingleTransAmount": "60001",
         "tradeMethods": [
           "VodafoneCash"
         ]
@@ -71,19 +76,19 @@
         ]
       },
       "SELL": {
-        "price": 3.66,
+        "price": 3.662,
         "pickedIndex": 1,
         "availableRows": 10,
-        "advNo": "12906962626649718784",
-        "nickName": "ST-GOLDEN",
-        "minSingleTransAmount": "12000",
-        "maxSingleTransAmount": "17000",
+        "advNo": "12935663615591411712",
+        "nickName": "DXB_DEALS",
+        "minSingleTransAmount": "25000",
+        "maxSingleTransAmount": "300000",
         "tradeMethods": [
-          "Abu Dhabi Commercial Bank ADCB",
           "Bank Transfer",
+          "Cash Deposit to Bank",
+          "Abu Dhabi Commercial Bank ADCB",
           "Emirates NBD",
-          "ADIB: Abu Dhabi Islamic Bank",
-          "Cash Deposit to Bank"
+          "ADIB: Abu Dhabi Islamic Bank"
         ]
       }
     },
@@ -92,10 +97,10 @@
         "price": 3.77,
         "pickedIndex": 1,
         "availableRows": 11,
-        "advNo": "12962514443621867520",
-        "nickName": "BadhanSheikh",
-        "minSingleTransAmount": "232",
-        "maxSingleTransAmount": "242",
+        "advNo": "12964234981159067648",
+        "nickName": "trusted_echange_SCC",
+        "minSingleTransAmount": "211",
+        "maxSingleTransAmount": "211",
         "tradeMethods": [
           "Bank Transfer"
         ]
@@ -118,15 +123,15 @@
     },
     "USD": {
       "BUY": {
-        "price": 1.001,
+        "price": 1.0,
         "pickedIndex": 1,
         "availableRows": 11,
-        "advNo": "13959597017251844096",
-        "nickName": "-GARFIELD-",
-        "minSingleTransAmount": "500",
+        "advNo": "13968557005442867200",
+        "nickName": "FAST-BUY-SELLR",
+        "minSingleTransAmount": "50",
         "maxSingleTransAmount": "15000",
         "tradeMethods": [
-          "Bank of Georgia"
+          "Bank Transfer"
         ]
       },
       "SELL": {
@@ -144,34 +149,32 @@
     },
     "EUR": {
       "BUY": {
-        "price": 0.939,
+        "price": 0.941,
         "pickedIndex": 1,
         "availableRows": 10,
-        "advNo": "13956465783584292864",
-        "nickName": "VELQO",
-        "minSingleTransAmount": "4500",
-        "maxSingleTransAmount": "78000",
+        "advNo": "13968806306340835328",
+        "nickName": "CRYPNODES",
+        "minSingleTransAmount": "1000",
+        "maxSingleTransAmount": "22339",
         "tradeMethods": [
           "SEPA (EU) bank transfer",
           "SEPA Instant",
-          "BBVA",
-          "ZEN",
-          "N26"
+          "Wise"
         ]
       },
       "SELL": {
-        "price": 0.992,
+        "price": 0.98,
         "pickedIndex": 1,
-        "availableRows": 11,
-        "advNo": "12961103441023651840",
-        "nickName": "SNOWPIERCE",
-        "minSingleTransAmount": "29500",
-        "maxSingleTransAmount": "29900",
+        "availableRows": 10,
+        "advNo": "12968691504315060224",
+        "nickName": "User-f4381",
+        "minSingleTransAmount": "570",
+        "maxSingleTransAmount": "600",
         "tradeMethods": [
+          "BBVA",
+          "Banco Sabadell (Spain)",
           "Banco Santander (Spain)",
-          "SEPA Instant",
-          "N26",
-          "BBVA"
+          "CaixaBank (Spain)"
         ]
       }
     }
