@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798247658224,
+  "updatedAt": 1798269726024,
   "source": "Binance P2P web endpoint",
   "asset": "USDT",
   "prices": {
@@ -38,64 +38,69 @@
         "price": 55.34,
         "pickedIndex": 1,
         "availableRows": 11,
-        "advNo": "12952207313422610432",
-        "nickName": "mahmoud3ellawy",
-        "minSingleTransAmount": "2000",
-        "maxSingleTransAmount": "500000",
+        "advNo": "12969862589444849664",
+        "nickName": "Smartpayyy",
+        "minSingleTransAmount": "20000",
+        "maxSingleTransAmount": "55400",
         "tradeMethods": [
           "Instapay"
         ]
       },
       "SELL": {
-        "price": 56.16,
+        "price": 56.23,
         "pickedIndex": 1,
-        "availableRows": 10,
-        "advNo": "12910661189045084160",
-        "nickName": "AL_OmDa",
-        "minSingleTransAmount": "10000",
-        "maxSingleTransAmount": "10001",
+        "availableRows": 11,
+        "advNo": "12808276496700526592",
+        "nickName": "LoDa8",
+        "minSingleTransAmount": "81",
+        "maxSingleTransAmount": "86",
         "tradeMethods": [
+          "Axis",
+          "OrangeCash",
           "VodafoneCash"
         ]
       }
     },
     "AED": {
       "BUY": {
-        "price": 3.686,
+        "price": 3.696,
         "pickedIndex": 1,
         "availableRows": 10,
-        "advNo": "13936716114934943744",
-        "nickName": "DXB_DEALS",
-        "minSingleTransAmount": "5000",
-        "maxSingleTransAmount": "3000000",
+        "advNo": "13954992050867220480",
+        "nickName": "BLOCKSY",
+        "minSingleTransAmount": "10000",
+        "maxSingleTransAmount": "85000",
         "tradeMethods": [
-          "Bank Transfer"
+          "Bank Transfer",
+          "Bank Transfer (Middle East)"
         ]
       },
       "SELL": {
-        "price": 3.66,
+        "price": 3.67,
         "pickedIndex": 1,
         "availableRows": 10,
-        "advNo": "12937764825147514880",
-        "nickName": "Hamedax76",
-        "minSingleTransAmount": "5000",
-        "maxSingleTransAmount": "10000",
+        "advNo": "12939323797927395328",
+        "nickName": "KING_USDT12",
+        "minSingleTransAmount": "24999",
+        "maxSingleTransAmount": "25000",
         "tradeMethods": [
-          "Aani"
+          "Bank Transfer",
+          "Abu Dhabi Commercial Bank ADCB",
+          "ADIB: Abu Dhabi Islamic Bank"
         ]
       }
     },
     "SAR": {
       "BUY": {
-        "price": 3.75,
+        "price": 3.76,
         "pickedIndex": 1,
         "availableRows": 11,
-        "advNo": "12965954691828883456",
-        "nickName": "Offer_price_24",
-        "minSingleTransAmount": "100",
-        "maxSingleTransAmount": "100",
+        "advNo": "12960939319368638464",
+        "nickName": "___R____I_____S____",
+        "minSingleTransAmount": "110",
+        "maxSingleTransAmount": "110",
         "tradeMethods": [
-          "Bank Transfer"
+          "urpay"
         ]
       },
       "SELL": {
@@ -116,15 +121,15 @@
     },
     "USD": {
       "BUY": {
-        "price": 0.999,
+        "price": 1.0,
         "pickedIndex": 1,
-        "availableRows": 11,
-        "advNo": "13969748079334535168",
-        "nickName": "Issam_FattouhCryp",
-        "minSingleTransAmount": "150",
-        "maxSingleTransAmount": "1747",
+        "availableRows": 10,
+        "advNo": "13968598179600904192",
+        "nickName": "Ambassador_Georgia",
+        "minSingleTransAmount": "500",
+        "maxSingleTransAmount": "100000",
         "tradeMethods": [
-          "TBC Bank"
+          "Bank of Georgia"
         ]
       },
       "SELL": {
@@ -142,12 +147,12 @@
     },
     "EUR": {
       "BUY": {
-        "price": 0.94,
+        "price": 0.938,
         "pickedIndex": 1,
         "availableRows": 10,
-        "advNo": "13958084964628078592",
-        "nickName": "-DILAN-",
-        "minSingleTransAmount": "500",
+        "advNo": "13947704910063538176",
+        "nickName": "VARADERO-",
+        "minSingleTransAmount": "1000",
         "maxSingleTransAmount": "9000",
         "tradeMethods": [
           "Bank of Georgia",
@@ -155,18 +160,18 @@
         ]
       },
       "SELL": {
-        "price": 0.992,
+        "price": 1.01,
         "pickedIndex": 1,
-        "availableRows": 10,
-        "advNo": "12961103441023651840",
-        "nickName": "SNOWPIERCE",
-        "minSingleTransAmount": "29500",
-        "maxSingleTransAmount": "29900",
+        "availableRows": 11,
+        "advNo": "12969876249121038336",
+        "nickName": "3x10",
+        "minSingleTransAmount": "329",
+        "maxSingleTransAmount": "330",
         "tradeMethods": [
+          "Banco Sabadell (Spain)",
           "Banco Santander (Spain)",
-          "SEPA Instant",
-          "N26",
-          "BBVA"
+          "BBVA",
+          "CaixaBank (Spain)"
         ]
       }
     }
